@@ -1,5 +1,52 @@
 # Changelog
 
+## [0.6.17](https://github.com/matwa13/crm/compare/crm-v0.6.16...crm-v0.6.17) (2026-12-04)
+
+
+### Features
+
+* **crm:** add the record files sweep port for an hourly recurring task ([af4003a](https://github.com/matwa13/crm/commit/af4003aa30e7f2b6b6899aae8f8a31aea1ce6a8b))
+* **crm:** download record attachments with an upload completion hook ([ae555c7](https://github.com/matwa13/crm/commit/ae555c78adeabcd09732fb6f4ef42cfbffb04811))
+* **crm:** download, track and serve a record's file attachments (ATN-98) ([ea6dde2](https://github.com/matwa13/crm/commit/ea6dde28b5df7bd177b7e9edb2f137c4d9ea3bba))
+* **crm:** expose record-scoped merge suggestions ([#55](https://github.com/matwa13/crm/issues/55)) ([1e00657](https://github.com/matwa13/crm/commit/1e00657b7da77ee686ebe3ec2c35bd7f5705082c))
+* **crm:** hand out a short-lived link to a record's file ([73bedb3](https://github.com/matwa13/crm/commit/73bedb3318bd4841fa500721c676de244229fd3f))
+* **crm:** mark attachment fields in the schema and depend on uploads ([7e68f65](https://github.com/matwa13/crm/commit/7e68f659fac56050fa981ab6d3050caf6d09820a))
+* **crm:** serve a record's files with a provenance check ([d02c881](https://github.com/matwa13/crm/commit/d02c88118488be4554542c5e9f51987723a99c08))
+
+
+### Bug Fixes
+
+* **crm:** accept the sync engine's upsert and delete on the record attachments port ([3a253dc](https://github.com/matwa13/crm/commit/3a253dcbe9b9687e716f92f90a0b5ce722de2ce9))
+* **crm:** align writable conflicts and suggestion output ([3cdb074](https://github.com/matwa13/crm/commit/3cdb074d2e1ee9853e4665e40312d6314cf73f88))
+* **crm:** assert the combined retention deadline ([#46](https://github.com/matwa13/crm/issues/46)) ([3d07e5b](https://github.com/matwa13/crm/commit/3d07e5b860641e92aed6224f1985520def93c4d4))
+* **crm:** avoid rsync in test mirror setup ([4e966f7](https://github.com/matwa13/crm/commit/4e966f74cd3db9066e70b53428aa09c7495ea252))
+* **crm:** clear the lint errors of the record files ([431e3b2](https://github.com/matwa13/crm/commit/431e3b2d025c5afee7c273444702ba4fcb4b0bee))
+* **crm:** distinguish record lifetimes during alias resolution ([#15](https://github.com/matwa13/crm/issues/15)) ([fb633c7](https://github.com/matwa13/crm/commit/fb633c7020d393edf15e95952606aaae62836da0))
+* **crm:** document the select choices vocabulary ([#12](https://github.com/matwa13/crm/issues/12)) ([bb30826](https://github.com/matwa13/crm/commit/bb3082678829420cdcf12434390ff6cb290f74d0))
+* **crm:** drain retention backlogs and remove retired outcomes ([#36](https://github.com/matwa13/crm/issues/36)) ([e29cd56](https://github.com/matwa13/crm/commit/e29cd56db35fad1020db2b21e5a3d079a40a43de))
+* **crm:** drop a file taken out of the record's field ([3a0ed05](https://github.com/matwa13/crm/commit/3a0ed0589f8e75feba92b7d4555644d6fada7826))
+* **crm:** fail a record's files read on an upload read fault instead of hiding it ([277fa86](https://github.com/matwa13/crm/commit/277fa86c305b877e4c01defe0f523a17b9c16133))
+* **crm:** fail an archive download at once as an unsupported type ([3053a8a](https://github.com/matwa13/crm/commit/3053a8ac55da23d2a59b548ca84d8d7f39babfd1))
+* **crm:** keep a record files backfill going past a record it cannot parse ([d509445](https://github.com/matwa13/crm/commit/d50944518509e653859166125757c3ff6027eb8b))
+* **crm:** let one edge stand for a record file when two downloads raced ([7e7f655](https://github.com/matwa13/crm/commit/7e7f655be6758f7e7c2e030dc1b22c0d43607616))
+* **crm:** merge the records a source folded into an upserted record ([#28](https://github.com/matwa13/crm/issues/28)) ([31e3fe2](https://github.com/matwa13/crm/commit/31e3fe26155458bd0a16a28023d4bf99400f6d8b))
+* **crm:** name the arm when resuming a parked block ([#43](https://github.com/matwa13/crm/issues/43)) ([4bdac6a](https://github.com/matwa13/crm/commit/4bdac6a5376078fef97c4605a85223e3aadb3ce9))
+* **crm:** preserve stored field settings and choose attachment providers ([#53](https://github.com/matwa13/crm/issues/53)) ([eb0e504](https://github.com/matwa13/crm/commit/eb0e504ebe290e6b1aeec6de83e6037db98a8cba))
+* **crm:** read attachment state from uploads and check access first ([1b07319](https://github.com/matwa13/crm/commit/1b0731981e39e54c17815a7b84394370e3a5c847))
+* **crm:** rebuild package without baked default bindings ([#39](https://github.com/matwa13/crm/issues/39)) ([5cf2e3d](https://github.com/matwa13/crm/commit/5cf2e3d88212911b9232532fcae93234f78fdf3d))
+* **crm:** retire an expired pending edge as failed and cover file retries ([fb0db4c](https://github.com/matwa13/crm/commit/fb0db4c0db88135ef2c10cc86100b7ccf95f7fb9))
+* **crm:** select the record attachments CRM with the port's one picker ([#31](https://github.com/matwa13/crm/issues/31)) ([37299e9](https://github.com/matwa13/crm/commit/37299e9237eb68740e7f7b843596f22949aea14d))
+* **crm:** skip unusable duplicate evidence ([#57](https://github.com/matwa13/crm/issues/57)) ([b7fd0e5](https://github.com/matwa13/crm/commit/b7fd0e526bf59c00e683ec46aa6654878ad26a39))
+* **crm:** take an attachment error code from a fetcher only from the contract vocabulary ([876cdd4](https://github.com/matwa13/crm/commit/876cdd41d44550f43ec616f41d7df784037c0147))
+* keep alias encryption keys in CRM owner frames ([#45](https://github.com/matwa13/crm/issues/45)) ([423db99](https://github.com/matwa13/crm/commit/423db99b094e18c58ce6dda40da1a874e0c8c37e))
+* preserve web component host contracts and eager bundles ([#33](https://github.com/matwa13/crm/issues/33)) ([9ba4af6](https://github.com/matwa13/crm/commit/9ba4af69179388f4b89dd2af3fc0c637bbcbd540))
+* **ui:** use SDK 0.0.70 lifecycle helpers ([#50](https://github.com/matwa13/crm/issues/50)) ([21692b8](https://github.com/matwa13/crm/commit/21692b8c5f39a1b755a5c3e6faf0d9a61748a6b3))
+
+
+### Performance Improvements
+
+* **crm:** load the applied schema once per batch and request ([#29](https://github.com/matwa13/crm/issues/29)) ([d8583eb](https://github.com/matwa13/crm/commit/d8583eb1b7b969375416ca5e3151de4331e78dc3))
+
 ## [0.6.16](https://github.com/kicksideai/crm/compare/crm-v0.6.15...crm-v0.6.16) (2026-11-21)
 
 
